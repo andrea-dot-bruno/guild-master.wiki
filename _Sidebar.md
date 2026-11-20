@@ -1,6 +1,6 @@
 ### Indice
 
-1. [[Guild Master]]
+1. [[Home]]
 2. [[Struttura del progetto]]
 3. [[Persistenza dei dati]]
 4. [[Estensioni future]]
